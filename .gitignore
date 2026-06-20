@@ -1,0 +1,18 @@
+# Chaves e credenciais
+*.pem
+*.ppk
+.env
+.env.*
+
+# Arquivos temporários e ferramentas locais
+tmp/
+.agents/
+.codex/
+
+# Pacotes locais duplicados
+output/*.zip
+
+# Sistema e editores
+Thumbs.db
+.DS_Store
+~$*.docx
